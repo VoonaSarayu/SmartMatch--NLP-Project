@@ -11,16 +11,3 @@ SmartMatch is an end-to-end NLP & Text Mining web application built with **Strea
    - **Semantic Embeddings (`all-MiniLM-L6-v2`)** cosine similarity + sentence-level evidence alignment.
    - **Actionable Output (`app.py`)**: Interactive executive dashboard with Match Gauge, Matched vs Missing Skill pills, Text Mining Lab, BoW/TF-IDF Explorer, and Markdown/JSON report export.
 
-## Quick Start
-
-```bash
-pip install -r requirements.txt
-python -m spacy download en_core_web_sm
-streamlit run app.py
-```
-
-## Running Tests
-
-```bash
-pytest -v
-```
